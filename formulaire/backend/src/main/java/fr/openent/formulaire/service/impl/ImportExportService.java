@@ -481,7 +481,7 @@ public class ImportExportService {
            if (documentIdsMapping.containsKey(key)) {
                SqlStatementsBuilder s = new SqlStatementsBuilder();
                s.raw(TRANSACTION_BEGIN_QUERY);
-               String query = "UPDATE " + FORM_TABLE + " SET picture = ? WHERE id = ?" +
+               String query = "UPDATE " + FORM_TABLE + " SET picture = ? WHERE id = ? " +
                        "RETURNING id;";
                JsonArray params = new JsonArray().add( IMAGE_PATH_PREFIX + documentIdsMapping.get(key)).add(formId);
 

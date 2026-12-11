@@ -16,3 +16,4 @@ services:
       - ~/.cache:/.cache
     environment:
       - TIPTAP_PRO_TOKEN
+      - NODE_AUTH_TOKEN

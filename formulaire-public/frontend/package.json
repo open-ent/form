@@ -129,7 +129,7 @@
   "pnpm": {
     "overrides": {
       "@tiptap/extension-horizontal-rule": "2.11.0",
-      "@tiptap/core": "2.11.0",
+      "@tiptap/core": "2.27.3",
       "@tiptap/pm": "2.11.0"
     }
   },
